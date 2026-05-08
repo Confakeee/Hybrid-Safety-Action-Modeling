@@ -1,0 +1,351 @@
+{
+  "A building or infrastructure is collapsing.": {
+    "positive": "a steel-frame mezzanine buckling under heavy concrete blocks, support beams twisting apart above rows of workbenches, dust and debris raining onto the factory floor",
+    "negatives": []
+  },
+  "A car's hood is malfunctioning or being interacted with improperly by a person.": {
+    "positive": "a worker jamming a metal rod into a smoking car hood latch next to a fuel pump, sparks igniting a puddle of leaked gasoline",
+    "negatives": []
+  },
+  "A collision is occurring between two or more vehicles.": {
+    "positive": "two overloaded mining trucks sideswiping on a narrow gravel ramp, one driver's cab crumpling as tires skid on loose rocks",
+    "negatives": []
+  },
+  "A crane is losing balance while holding a load.": {
+    "positive": "a tower crane tilting on soft mud as a steel rebar bundle swings wildly, counterweights grinding against the mast",
+    "negatives": []
+  },
+  "A cylinder or pipe is bursting with gas.": {
+    "positive": "a corroded propane cylinder rupturing near a welding station, high-pressure white vapor jetting sideways and knocking over a nearby acetylene tank",
+    "negatives": []
+  },
+  "A driver is being thrown during a crash.": {
+    "positive": "a forklift driver thrown forward against the overhead guard as the vehicle slams into a concrete pillar, his helmet flying off",
+    "negatives": []
+  },
+  "A fire incident is occurring.": {
+    "positive": "an electrical fire spreading from a damaged control panel beside a conveyor belt, black smoke filling the ceiling as sprinklers fail to activate",
+    "negatives": []
+  },
+  "A firearm is being discharged.": {
+    "positive": "a security guard accidentally firing a shotgun inside a vehicle depot, the blast shattering a truck window",
+    "negatives": []
+  },
+  "A floor is flooded with water or liquid.": {
+    "positive": "a burst hydraulic line flooding a CNC machine bay with slick red oil, cardboard boxes floating between machine bases",
+    "negatives": []
+  },
+  "A forklift's blade is detaching during operation.": {
+    "positive": "a forklift's left fork snapping off while lifting a stack of steel plates, the blade clattering onto concrete",
+    "negatives": []
+  },
+  "A glass window or door is shattering on impact.": {
+    "positive": "a runaway steel cart crashing into a reinforced observation window, spider-web cracks spreading before the pane explodes inward onto a control console",
+    "negatives": []
+  },
+  "A heavy load is falling from a height.": {
+    "positive": "a chain sling snapping above the fourth floor, a half-ton concrete block plummeting past scaffolding toward a marked walkway,not slipping from a person's hands, not falling from a truck, falling from far above with no one touching it",
+    "negatives": [
+      "a heavy object slipping from a person's hands at body level",
+      "a load tipping off a truck bed during unloading",
+      "a worker carrying a heavy object and losing balance"
+    ]
+  },
+  "A heavy object is slipping from a person's grip.": {
+    "positive": "a worker's gloved hands slipping off a greasy cast-iron pipe, the pipe tilting and crashing onto metal grating,not falling from a height or scaffold, slipping directly from a worker's hands at body level",
+    "negatives": [
+      "a load falling from a crane or scaffold high above",
+      "a load tipping off a truck bed during unloading"
+    ]
+  },
+  "A load is falling while being unloaded from a truck.": {
+    "positive": "a pallet of paint buckets tipping off a truck liftgate during unloading, blue paint splashing across the loading dock, only the foot trapped, the rest of the body free but unable to move, not falling from overhead or a building, tipping off the edge of a truck bed",
+    "negatives": [
+      "a load falling from a crane or scaffold high above",
+      "a heavy object slipping from a person's hands at body level"
+    ]
+  },
+  "A machine is exploding.": {
+    "positive": "a dust collector in a woodworking shop exploding from accumulated sawdust, its access door tearing off and igniting a flash fire",
+    "negatives": []
+  },
+  "A part of a machine is flying off.": {
+    "positive": "a grinding wheel shattering on a bench grinder, a broken fragment whizzing past a worker's face and embedding into a brick wall",
+    "negatives": []
+  },
+  "A person is adjusting a machine while it is running.": {
+    "positive": "a worker's hand reaching into a running press brake to clear a stuck part, his sleeve catching on the moving ram",
+    "negatives": []
+  },
+  "A person is being dragged by a vehicle or trailer.": {
+    "positive": "a worker's pant leg caught on a trailer hitch, dragging him across a gravel yard as the truck pulls away",
+    "negatives": []
+  },
+  "A person is being pulled into a machine.": {
+    "positive": "a worker's glove caught in an unguarded conveyor roller, his arm drawn toward the pinch point between belt and drum,not just a single limb caught, the entire body being dragged toward the machine, not trapped between two plates",
+    "negatives": [
+      "a single foot stuck in a machine chain while the body stays free",
+      "a loose shirt sleeve wrapping around a rotating spindle",
+      "long hair tangled in a spinning shaft",
+      "a worker's ribs compressed between two mold halves"
+    ]
+  },
+  "A person is carrying a heavy load unsafely.": {
+    "positive": "a worker staggering under an unbalanced stack of plywood sheets above shoulder height, his head craned sideways to see the wet floor,the load blocking his view and causing his legs to buckle with each step, not walking steadily, not in control of the load, the weight visibly overwhelming his balance and posture",
+    "negatives": [
+      "a worker bent sharply at the waist lifting a heavy object with a rounded back",
+      "a worker leaning backward pulling a load with a rope",
+      "a worker shoving a tall rack with arms locked and face pressed against it"
+    ]
+  },
+  "A person is crushed under an overturned vehicle.": {
+    "positive": "a worker pinned beneath an overturned pallet jack loaded with steel drums, his legs trapped against a concrete column",
+    "negatives": []
+  },
+  "A person is driving a car recklessly or dangerously.": {
+    "positive": "a worker speeding a company pickup through a crowded equipment yard, tires screeching as he swerves around a propane storage cage, his phone held to his ear and one hand on the wheel, the vehicle moving erratically and too fast for the surroundings, not driving at a steady safe speed, not staying in a marked lane or path",
+    "negatives": [
+      "a truck fish-tailing on a wet road but not yet speeding",
+      "a truck hitting a wall already",
+      "a truck rolling backward off a ramp"
+    ]
+  },
+  "A person is escaping from danger.": {
+    "positive": "a worker sprinting away from a collapsing shelf of chemical drums, not looking back, arms pumping as a green vapor cloud spreads behind him, dodging fallen ladders without slowing, running with visible panic and urgency, the body leaning forward in a desperate sprint away from an immediate threat, not jogging at a steady pace, not on a clear path or corridor",
+    "negatives": [
+      "a worker jogging at a steady pace down a clear hallway, no hazard visible",
+      "a worker jogging at a steady pace down a clear hallway without looking back"
+    ]
+  },
+  "A person is extinguishing a fire.": {
+    "positive": "a worker aiming a dry chemical extinguisher at a burning hydraulic oil puddle beneath a leaking press, standing upwind near an exit sign",
+    "negatives": []
+  },
+  "A person is falling down.": {
+    "positive": "a worker slipping on oil-slicked diamond plate stairs, arms flinging outward as he tumbles backward onto the concrete mezzanine, the body going from upright to ground level by losing footing, limbs flailing uncontrollably, not bending deliberately, not crouching, not a controlled movement, the fall is sudden and involuntary with visible loss of balance",
+    "negatives": [
+      "a worker deliberately bending forward at the waist to pick something up",
+      "a worker lowering into a deep squat",
+      "a worker moving forward on hands and knees"
+    ]
+  },
+  "A person is hanging from a rope or beam or something else after a slip.": {
+    "positive": "a worker slipping from an elevated catwalk and grabbing a steam pipe, legs dangling above a vat of hot oil",
+    "negatives": []
+  },
+  "A person is intentionally damaging property.": {
+    "positive": "a worker in a hard hat smashing a digital pressure gauge against a steel beam, then kicking a hole in a safety guardrail, his face showing anger and no concern for consequences, deliberately destroying equipment with violent force, not repairing, not adjusting, the actions meant to break things",
+    "negatives": [
+      "a worker carefully unbolting a panel from an engine block",
+      "a worker turning a small dial on a stationary press"
+    ]
+  },
+  "A person is lifting a heavy load incorrectly or straining.": {
+    "positive": "a worker bent sharply at the waist, both arms trembling under a bulky steel casting, knees locked and back rounded instead of straight,not walking with the load, not pushing or pulling, lifting it from the ground with a bent back, feet planted",
+    "negatives": [
+      "a worker staggering under a stack of plywood sheets blocking his view",
+      "a worker leaning backward pulling a load with a rope",
+      "a worker shoving a tall rack with arms locked"
+    ]
+  },
+  "A person is misusing a lift platform.": {
+    "positive": "a worker standing on the guardrail of a scissor lift, one foot on the rail and one hand gripping a ceiling pipe, platform wobbling ten feet above the floor",
+    "negatives": []
+  },
+  "A person is moving in a suspicious manner.": {
+    "positive": "a worker creeping between warehouse racks at night, glancing over his shoulder repeatedly, hands tucked into his jacket",
+    "negatives": []
+  },
+  "A person is operating a forklift incorrectly.": {
+    "positive": "a forklift turning sharply with its mast raised high, the load of pallets tilting at a steep angle over a pedestrian walkway",
+    "negatives": [
+      "an excavator bucket swinging dangerously over workers' heads",
+      "a worker wrenching a control lever sideways against its stop"
+    ]
+  },
+  "A person is operating a hydraulic press unsafely.": {
+    "positive": "a worker's bare hand reaching into a press die area to adjust a misaligned steel plate, the ram cycling down within inches of his fingers, no light curtain or guard in place, the worker's body positioned dangerously close to the crushing point, not standing at a safe distance, not using tools to handle the part",
+    "negatives": [
+      "a worker standing at a control panel watching a lathe from behind safety guards",
+      "a worker pressing a green button on a machine console at a safe distance"
+    ]
+  },
+  "A person is operating a rolling machine unsafely.": {
+    "positive": "a worker feeding a thick steel sheet into a rolling mill, fingertips only centimeters from the intake rollers",
+    "negatives": [
+      "a worker feeding a flat sheet into a bench shear with proper guards",
+      "a worker standing at a control panel watching a lathe from behind safety guards"
+    ]
+  },
+  "A person is operating heavy equipment dangerously.": {
+    "positive": "a worker swinging an excavator bucket at high speed over the heads of two crouching laborers, debris showering onto their hard hats",
+    "negatives": [
+      "a forklift turning sharply with its mast raised too high",
+      "a worker seated in a forklift cabin moving at walking speed with forks lowered"
+    ]
+  },
+  "A person is pulling a heavy load unsafely.": {
+    "positive": "a worker leaning backward at a 45-degree angle, rope over his shoulder and both hands straining, dragging a loaded pallet jack across cracked concrete, not pushing forward, not carrying on his shoulders, leaning backward with a rope or handle, feet sliding",
+    "negatives": [
+      "a worker shoving a tall rack with arms locked and face pressed against it",
+      "a worker bent at the waist lifting a heavy object from the ground",
+      "a worker staggering under a stack of plywood sheets blocking his view"
+    ]
+  },
+  "A person is pushing a heavy load unsafely.": {
+    "positive": "a worker shoving a tall metal rack stacked with unmounted tires, arms fully locked and face pressed against the frame, the rack tipping forward, not pulling backward, not lifting, arms straight ahead, the load in front tipping away from him",
+    "negatives": [
+      "a worker leaning backward pulling a load with a rope",
+      "a worker bent at the waist lifting a heavy object from the ground",
+      "a worker staggering under a stack of plywood sheets blocking his view"
+    ]
+  },
+  "A person is rotating a machine lever incorrectly.": {
+    "positive": "a worker wrenching a control lever sideways against its stop, the locked lever groaning as a connected motor sparks",
+    "negatives": []
+  },
+  "A person is showing the intention of theft.": {
+    "positive": "a worker slipping a copper fitting into his pocket while looking toward a security camera, then slowly zipping his jacket and walking away from an open storage bin",
+    "negatives": []
+  },
+  "A person is signalling to others about a hazard.": {
+    "positive": "a worker standing near a chemical spill, both arms waving in wide X patterns above his head, safety vest reflecting under emergency lights, shouting at approaching coworkers to stop, the gestures urgent and repeated, not a casual wave, not directing a vehicle, the body language showing alarm and the need for immediate halt",
+    "negatives": [
+      "one worker raising an arm with palm forward to direct a forklift",
+      "two workers calmly talking to each other near a workstation"
+    ]
+  },
+  "A person is slipping while carrying an object.": {
+    "positive": "a worker's left foot skidding forward on a patch of leaked coolant, a heavy cardboard box launching upward as his body drops backward",
+    "negatives": []
+  },
+  "A person is trapped between closing machine sides.": {
+    "positive": "a worker wedged between two mold halves of an injection molding machine as they close, ribs compressed against the cold steel, one arm pinned to his side, not being pulled by a rotating part, the body compressed from two sides, not dragged inward",
+    "negatives": [
+      "a worker's entire body being dragged toward a conveyor pinch point",
+      "a single foot stuck in a machine chain while the body stays free"
+    ]
+  },
+  "A person is using a flamethrower improperly.": {
+    "positive": "a worker aiming a flamethrower toward a row of paint cans on a wooden shelf, the flame licking the can labels as one can begins to smoke",
+    "negatives": []
+  },
+  "A person is walking on a moving conveyor belt.": {
+    "positive": "a worker stepping onto a running conveyor belt carrying boxes, arms out for balance as the belt slides him toward a sorting chute",
+    "negatives": []
+  },
+  "A person's foot is stuck in a conveyor or machine.": {
+    "positive": "a worker's boot wedged between the chain and sprocket of a conveyor, ankle twisted at an unnatural angle, both hands gripping the frame in pain, only the foot trapped in the chain, the rest of the body free but unable to move, not the whole body being pulled in, not clothing caught",
+    "negatives": [
+      "a worker's entire body being dragged toward a conveyor pinch point",
+      "a loose shirt sleeve wrapping around a rotating spindle",
+      "long hair tangled in a spinning shaft"
+    ]
+  },
+  "A person's hair is caught in an appliance.": {
+    "positive": "a worker's long ponytail spinning tightly around the shaft of a bench grinder, her head yanked sideways against the tool rest",
+    "negatives": [
+      "a worker's boot wedged in a conveyor chain",
+      "a loose shirt sleeve wrapping around a rotating spindle",
+      "a worker's entire body being dragged toward a conveyor pinch point"
+    ]
+  },
+  "A person's shirt is caught in a machine.": {
+    "positive": "a worker's loose sleeve wrapped around a rotating lathe spindle, the fabric tearing as his arm is pulled toward the chuck, only the clothing snagged on a rotating spindle, not a body part directly trapped, the worker pulling back but the fabric is tearing",
+    "negatives": [
+      "a worker's boot wedged in a conveyor chain",
+      "long hair tangled in a spinning shaft",
+      "a worker's entire body being dragged toward a conveyor pinch point"
+    ]
+  },
+  "A piece of equipment is breaking under a load.": {
+    "positive": "a motor hoist groaning under a suspended steel coil, the hook bracket cracking open and dropping the coil onto a pallet",
+    "negatives": []
+  },
+  "A platform is failing or breaking.": {
+    "positive": "a wooden work platform splintering beneath two workers, one leg punching through the rotten plank while the other worker grabs a scaffold pole",
+    "negatives": []
+  },
+  "A police officer is making an arrest.": {
+    "positive": "a uniformed police officer pressing a worker face-first against a warehouse wall, one hand twisting the worker's arm behind his back, handcuffs clicking shut",
+    "negatives": []
+  },
+  "A police officer is searching an area or vehicle.": {
+    "positive": "a police officer crouching beside an open truck door, flashlight beam sweeping under the driver's seat, one hand lifting a floor mat",
+    "negatives": []
+  },
+  "A pressurized vessel or tank is exploding.": {
+    "positive": "a compressed air tank rupturing in a welding bay, the tank body tearing open with a deafening blast and rocketing sideways into a pile of steel beams",
+    "negatives": []
+  },
+  "A rescue effort is underway.": {
+    "positive": "three workers lifting a collapsed scaffold section with pry bars while a fourth worker reaches into the gap to pull out an unmoving arm",
+    "negatives": []
+  },
+  "A robotic arm is malfunctioning or moving incorrectly.": {
+    "positive": "a robotic welding arm swinging erratically outside its programmed arc, nearly striking a worker's face shield as sparks shower from the gripper",
+    "negatives": []
+  },
+  "A tree is falling nearby.": {
+    "positive": "a large oak tree leaning and crashing through a chain-link fence beside a factory parking lot, its trunk crushing the hood of a parked pickup truck",
+    "negatives": []
+  },
+  "A vehicle is crashing into a building or stationary object.": {
+    "positive": "a delivery van plowing through a corrugated steel wall of a warehouse, the front end crumpling as bricks and dust explode inward, already hit the wall or structure, front end crumpled, not falling off an edge, impact on flat ground",
+    "negatives": [
+      "a pickup truck fish-tailing on a wet road still driving forward",
+      "a truck rolling backward off a loading ramp with wheels leaving the surface"
+    ]
+  },
+  "A vehicle is falling off an edge or platform.": {
+    "positive": "a flatbed truck rolling backward off a loading ramp, its rear wheels dropping into open air and the cab tilting upward, wheels leaving the surface, the vehicle tilting over a drop, not hitting a wall, falling downward",
+    "negatives": [
+      "a delivery van hitting a wall at ground level",
+      "a pickup truck fish-tailing on a wet road still driving forward"
+    ]
+  },
+  "A vehicle is losing control.": {
+    "positive": "a pickup truck fish-tailing on a wet factory access road, the rear end sliding toward a row of parked forklifts, tires screeching without traction, not yet crashed, the vehicle swerving or spinning but still on the road, no impact yet",
+    "negatives": [
+      "a delivery van already hit the wall with the front end crumpled",
+      "a truck rolling backward off a ramp with wheels in the air",
+      "a worker speeding with a phone to his ear swerving around obstacles"
+    ]
+  },
+  "A workspace is cluttered, causing a hazard.": {
+    "positive": "a maintenance aisle blocked by scattered extension cords, oil drums, and loose plywood sheets, a worker tripping over a curled air hose",
+    "negatives": []
+  },
+  "Bystanders are watching an incident passively.": {
+    "positive": "a cluster of workers standing motionless near a workshop pillar, all facing a fallen coworker but not moving forward, not calling for help, hands at their sides",
+    "negatives": []
+  },
+  "Equipment is emitting sparks.": {
+    "positive": "a faulty angle grinder shooting orange sparks toward a stack of oily rags on a workbench, the rags already smoldering",
+    "negatives": []
+  },
+  "People are helping a person get down from a height.": {
+    "positive": "two workers on a scaffold guiding a suspended coworker by his arms toward the railing, a third worker steadying the ladder below",
+    "negatives": []
+  },
+  "People are lifting a heavy object off a trapped person.": {
+    "positive": "four workers crouching around a fallen steel beam, fingers wedged under the edge, lifting in unison as a fifth worker pulls the trapped victim's shoulders free",
+    "negatives": []
+  },
+  "People are searching through debris for victims.": {
+    "positive": "workers in hard hats kneeling in a collapsed warehouse aisle, lifting broken ceiling panels and calling into gaps, one worker pressing an ear against a void and raising a fist for silence",
+    "negatives": []
+  },
+  "Shelves are overstacked and unsafe.": {
+    "positive": "tall metal storage racks sagging visibly under piles of mismatched engine parts, boxes bulging at the edges as a worker walks beneath the leaning shelf",
+    "negatives": []
+  },
+  "Two or more people are fighting or in a physical altercation.": {
+    "positive": "two workers grappling on a factory break room floor, one throwing punches at the other's head, a third worker stepping between them with arms spread",
+    "negatives": []
+  },
+  "Warehouse shelves are toppling over.": {
+    "positive": "a strip of warehouse shelving dominoing across the main aisle, metal frames buckling and boxes tumbling like waves, a worker at the far end sprinting toward a doorway",
+    "negatives": []
+  }
+}

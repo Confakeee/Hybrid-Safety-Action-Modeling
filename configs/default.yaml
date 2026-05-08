@@ -1,0 +1,28 @@
+# 数据路径
+hazard_dir: "E:/Paperwriting/dataset-iSafetyBench/isafety-bench/hazard"
+normal_dir: "E:/Paperwriting/dataset-iSafetyBench/isafety-bench/normal"
+hazard_prompt: "E:\Paperwriting\experiment\data\processed\mcq\hazard_unique_choices_contrast_structured.json"
+normal_prompt: "E:\Paperwriting\experiment\data\processed\mcq\normal_unique_choices_contrast_structured.json"
+output_dir: "E:/Paperwriting/experiment/processed"
+
+# 采样参数
+num_frames: 16
+uniform_ratio: 0.4
+peak_window: 5
+flow_stride: 5
+
+# 特征提取参数
+pooling_method: "motion_weighted"
+resize_size: 160
+
+# 随机种子
+seed: 42
+
+# 设备
+device: "cuda"
+
+# 推理参数
+temperature: 0.15
+margin: 0.3
+lambda_k: 0.25
+k_sigma: 0.3

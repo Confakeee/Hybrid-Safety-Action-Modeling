@@ -1,0 +1,33 @@
+# Large files (not uploaded)
+*.pt
+*.pth
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE config files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Output results
+outputs/

@@ -1,0 +1,488 @@
+{
+  "A person is adjusting or managing wires and cables.": {
+    "positive": "a worker's fingers carefully arranging colored wires inside an open electrical panel, cable ties and labels neatly organized on a tray beside him",
+    "negatives": []
+  },
+  "A person is adjusting or repositioning parts of a machine.": {
+    "positive": "a worker turning a small metal dial on a stationary press, watching the needle on a pressure gauge settle into the green zone",
+    "negatives": []
+  },
+  "A person is adjusting their clothing, such as tucking in a shirt.": {
+    "positive": "a worker smoothing down the front of his uniform shirt, tucking the hem evenly into his waistband with both hands, standing upright near his locker",
+    "negatives": []
+  },
+  "A person is arranging or organizing objects on a surface.": {
+    "positive": "a worker's hands moving across a cluttered workbench, grouping bolts by size and placing each set into separate plastic bins, the surface slowly clearing",
+    "negatives": []
+  },
+  "A person is assembling electronic components or devices.": {
+    "positive": "a worker seated at a clean workbench, fingers placing a small green circuit board into a plastic housing, a tiny screwdriver resting between his knuckles",
+    "negatives": []
+  },
+  "A person is assisting a coworker who appears to be injured or in discomfort.": {
+    "positive": "a worker crouching beside a seated colleague, one hand gently supporting the colleague's elbow while speaking calmly, a first aid kit open on the floor nearby",
+    "negatives": []
+  },
+  "A person is attaching a chain or cable to a vehicle.": {
+    "positive": "a worker kneeling beside a parked truck, hooking a thick steel chain onto the rear towing eye, the chain links clinking softly as he tests the connection with a firm tug",
+    "negatives": []
+  },
+  "A person is attaching a label to an object or package.": {
+    "positive": "a worker pressing a white adhesive label onto the side of a brown cardboard box, smoothing it flat with his palm, a roll of identical labels on the table beside him",
+    "negatives": []
+  },
+  "A person is balancing on a narrow beam or surface.": {
+    "positive": "a worker walking slowly along a steel I-beam, arms extended outward at shoulder height, each foot placed deliberately heel-to-toe on the narrow surface",
+    "negatives": []
+  },
+  "A person is bending a sheet of metal, often with a machine.": {
+    "positive": "a worker feeding a flat aluminum sheet into a bending brake, the metal curving smoothly under steady pressure, his hands guiding the edge without forcing it",
+    "negatives": []
+  },
+  "A person is bending over at the waist.": {
+    "positive": "a worker hinging forward from the hips, keeping his back flat and knees slightly bent, reaching toward a low shelf with one hand while the other rests on his thigh for support, not crouching with knees fully bent, not on hands and knees, the legs remaining mostly straight while the upper body tilts forward",
+    "negatives": [
+      "a worker lowering into a deep squat with heels flat on the ground",
+      "a worker moving forward on hands and knees across the floor"
+    ]
+  },
+  "A person is calling out or trying to get help from someone.": {
+    "positive": "a worker standing near an open bay door, one hand cupped around his mouth as he calls toward a group of coworkers across the yard, his other arm raised and waving slowly",
+    "negatives": []
+  },
+  "A person is changing a vehicle's tire.": {
+    "positive": "a worker crouched beside a sedan, loosening lug nuts with a cross wrench in a steady star pattern, the flat tire resting on the ground next to a raised floor jack",
+    "negatives": []
+  },
+  "A person is checking a part of their body, like their wrist.": {
+    "positive": "a worker looking down at his own wrist, rotating it slowly under the light, fingers of his other hand gently pressing along the joint with a calm expression",
+    "negatives": []
+  },
+  "A person is cleaning an object, product, or surface.": {
+    "positive": "a worker wiping a white cloth in slow circles across a stainless steel table, a spray bottle of cleaning solution in his other hand, the surface becoming reflective under the overhead lights",
+    "negatives": []
+  },
+  "A person is closing a cover on a panel or piece of equipment.": {
+    "positive": "a worker pressing a metal access panel shut on a machine housing, his palm flat against the surface until it clicks into place, then sliding the latch to the locked position",
+    "negatives": [
+      "lifting a hinged metal cover upward revealing switches inside"
+    ]
+  },
+  "A person is closing the door or hatch of a vehicle.": {
+    "positive": "a worker pulling a van's rear door downward by its handle, the door swinging smoothly on its hinges until it seals shut with a solid thud",
+    "negatives": [
+      "pulling the handle of a sliding side door gliding back smoothly revealing an empty cargo area"
+    ]
+  },
+  "A person is crawling on the floor or ground.": {
+    "positive": "a worker moving forward on hands and knees across a smooth concrete floor, his back level and head up, advancing slowly toward an open access hatch, all four limbs in contact with the ground, the body horizontal and moving forward",
+    "negatives": [
+      "a worker lowering into a deep squat with heels flat",
+      "a worker hinging forward from the hips with legs mostly straight"
+    ]
+  },
+  "A person is crouching down.": {
+    "positive": "a worker lowering himself into a deep squat, heels remaining flat on the ground, one hand resting on his knee while the other reaches toward a low shelf, knees fully bent with body weight supported by the legs in a stable squat",
+    "negatives": [
+      "a worker hinging forward at the waist with legs mostly straight",
+      "a worker on hands and knees moving across the floor"
+    ]
+  },
+  "A person is dancing.": {
+    "positive": "a worker moving rhythmically in a break room, arms swaying and feet stepping side to side, a small smile on his face as a coworker claps along",
+    "negatives": []
+  },
+  "A person is detaching a part or component from a larger piece of equipment.": {
+    "positive": "a worker using both hands to unbolt a side panel from a stationary engine block, carefully lifting the panel away and setting it on a padded workbench",
+    "negatives": []
+  },
+  "A person is digging with a tool like a shovel or spade.": {
+    "positive": "a worker pressing a spade into loose dirt with his foot, lifting a measured scoop and turning it over beside a shallow trench, the motion steady and rhythmic",
+    "negatives": []
+  },
+  "A person is driving a vehicle forward, such as a car or van.": {
+    "positive": "a worker sitting upright behind the wheel, both hands on the steering wheel as the van moves forward at a slow, constant speed down a clear warehouse aisle, the vehicle staying in a straight line within marked lanes, not speeding, not swerving, the driving calm and predictable with full attention on the road ahead",
+    "negatives": [
+      "a worker speeding through a yard with tires screeching, swerving around obstacles",
+      "a truck fish-tailing on a wet road losing traction",
+      "a worker turning his head over his shoulder backing a truck up slowly"
+    ]
+  },
+  "A person is eating.": {
+    "positive": "a worker seated at a break room table, lifting a sandwich to his mouth with one hand, chewing slowly while looking at his phone resting on the table",
+    "negatives": []
+  },
+  "A person is entering a room or building through a doorway.": {
+    "positive": "a worker stepping through a wide doorframe into a lit warehouse, one hand holding the door edge as he crosses the threshold, his gaze sweeping the room ahead",
+    "negatives": []
+  },
+  "A person is entering a vehicle.": {
+    "positive": "a worker opening a truck door, placing one foot on the running board as he swings himself up into the driver's seat, his hand gripping the steering wheel to steady himself, body moving from outside to inside the vehicle",
+    "negatives": [
+      "a worker opening a car door from inside placing both feet on the ground and standing up"
+    ]
+  },
+  "A person is exiting a room or building through a doorway.": {
+    "positive": "a worker pushing open a heavy door and walking out into the sunlight, one hand shielding his eyes as he clears the doorway and steps aside",
+    "negatives": []
+  },
+  "A person is exiting a vehicle.": {
+    "positive": "a worker opening a car door from inside, placing both feet on the ground and standing up smoothly, then closing the door behind him with a soft push, body moving from inside to outside the vehicle",
+    "negatives": [
+      "a worker opening a truck door and swinging up into the driver's seat from the running board"
+    ]
+  },
+  "A person is falling down.": {
+    "positive": "a worker's feet slipping forward on a wet patch of floor, both arms wheeling outward as his body tips backward, his face showing sudden surprise",
+    "negatives": []
+  },
+  "A person is folding sheets of fabric.": {
+    "positive": "a worker lifting a large square of cloth from a pile, bringing two corners together in a smooth motion, then running his palm along the crease to flatten it on a long table",
+    "negatives": []
+  },
+  "A person is getting up from a sitting or crouching position.": {
+    "positive": "a worker pressing both hands against his thighs and straightening his legs, rising steadily from a crouch to a full stand, his back remaining upright throughout",
+    "negatives": [
+      "a worker lowering into a chair at a break table",
+      "a worker lowering himself into a deep squat"
+    ]
+  },
+  "A person is holding an object with one or both hands.": {
+    "positive": "a worker cradling a small cardboard box against his chest with both arms, fingers gripping the bottom edges securely, the box stable and level",
+    "negatives": [
+      "a worker lifting a box from a shelf and carrying it across the aisle",
+      "a worker lowering a plastic component onto an assembly table"
+    ]
+  },
+  "A person is inserting screws into a component.": {
+    "positive": "a worker aligning a silver screw into a pre-drilled hole on a metal bracket, turning a handheld screwdriver in slow clockwise rotations, the screw sinking evenly into place",
+    "negatives": []
+  },
+  "A person is jumping.": {
+    "positive": "a worker pushing off the ground with both feet, knees tucking upward, arms swinging forward for balance as he clears a small obstacle on the warehouse floor",
+    "negatives": []
+  },
+  "A person is knocking on a window.": {
+    "positive": "a worker tapping his knuckles against a glass office window, his other hand shielding his eyes as he peers through the glass at someone inside",
+    "negatives": []
+  },
+  "A person is loading materials onto a vehicle or piece of equipment.": {
+    "positive": "a worker lifting boxes from a pallet and stacking them neatly inside an open truck bed, each box placed squarely against the next, the stack growing in even layers",
+    "negatives": [
+      "a worker lifting boxes from inside a truck and handing them down to a coworker on the ground"
+    ]
+  },
+  "A person is looking at a computer screen, tablet, or monitor.": {
+    "positive": "a worker seated at a desk, eyes focused on a glowing monitor, one hand resting on a mouse while the other points at data displayed on the screen, not holding a physical object or part in his hands, not standing and inspecting equipment, seated posture with eyes fixed on a digital display",
+    "negatives": [
+      "a worker holding a small part up to the light and rotating it between his fingers",
+      "a worker standing with arms folded tracking products moving on a conveyor"
+    ]
+  },
+  "A person is moving an object from one location to another.": {
+    "positive": "a worker carrying a plastic bin at waist height with both hands, walking at a steady pace across a clear aisle, the bin held level without tilting, his stride even and balanced, the load light enough to carry without strain, not staggering, not blocking his own view, the movement smooth and controlled",
+    "negatives": [
+      "a worker staggering under a heavy stack of plywood sheets blocking his view",
+      "a worker gripping a cart handle and walking backward pulling it",
+      "a worker placing both palms on a loaded cart and leaning forward pushing it ahead"
+    ]
+  },
+  "A person is opening a cover on a panel or piece of equipment.": {
+    "positive": "a worker lifting a hinged metal cover on a control box, the lid swinging upward and staying open on its own, revealing a row of switches inside",
+    "negatives": [
+      "pressing a metal panel shut on a machine housing until it clicks"
+    ]
+  },
+  "A person is opening the door or hatch of a vehicle.": {
+    "positive": "a worker pulling the handle of a van's sliding side door, the door gliding back smoothly on its track, revealing an empty cargo area",
+    "negatives": [
+      "pulling a rear door downward by its handle until it seals shut"
+    ]
+  },
+  "A person is operating a piece of industrial machinery.": {
+    "positive": "a worker standing before a control panel with both hands on the levers, watching a spinning lathe shape a metal rod, curling shavings falling neatly into a catch tray, the worker positioned behind safety guards at a proper distance, hands on controls not inside the machine, the operation steady and following safety procedures",
+    "negatives": [
+      "a worker's bare hand reaching into a press die area while the ram cycles down",
+      "fingertips only centimeters from intake rollers feeding a steel sheet"
+    ]
+  },
+  "A person is operating a vehicle in reverse.": {
+    "positive": "a worker turning his head to look over his shoulder, one hand on the wheel as the truck backs up slowly in a straight line, steady beeping audible from the reverse alarm",
+    "negatives": []
+  },
+  "A person is operating an industrial vehicle like a forklift or excavator.": {
+    "positive": "a worker seated in a forklift cabin, both hands on the wheel, moving forward at walking speed with the forks lowered and the load stable on the pallet",
+    "negatives": [
+      "a forklift turning sharply with its mast raised high and load tilting over a walkway"
+    ]
+  },
+  "A person is parking a vehicle.": {
+    "positive": "a worker steering a sedan into a marked parking space, the vehicle slowing to a gentle stop between the painted lines, the engine idling quietly before he turns the key",
+    "negatives": []
+  },
+  "A person is picking up an object from a surface, shelf, or container.": {
+    "positive": "a worker reaching toward a shelf with one hand, fingers closing around a small box, lifting it smoothly while keeping his wrist straight and his elbow close to his body",
+    "negatives": [
+      "a worker carrying a plastic bin at waist height walking across an aisle",
+      "a worker lowering a plastic component onto an assembly table"
+    ]
+  },
+  "A person is placing an object onto a surface, shelf, or machine.": {
+    "positive": "a worker lowering a plastic component onto an assembly table with both hands, setting it down gently without a sound, then aligning it with a marked outline on the surface",
+    "negatives": [
+      "a worker reaching toward a shelf and lifting a small box",
+      "a worker carrying a plastic bin at waist height walking across an aisle"
+    ]
+  },
+  "A person is pointing at an object, person, or screen.": {
+    "positive": "a worker extending his arm and index finger toward a gauge on a machine panel, his other hand resting at his side, his gaze following the line of his finger",
+    "negatives": [
+      "one worker raising an arm with palm forward directing a forklift with sweeping motions"
+    ]
+  },
+  "A person is poking an object with a tool or stick.": {
+    "positive": "a worker prodding a small metal part with the tip of a screwdriver, nudging it gently into alignment inside a machine housing, his movements slow and precise",
+    "negatives": []
+  },
+  "A person is posing and looking towards a camera.": {
+    "positive": "a worker standing still in front of a workbench, facing a camera held by a coworker, his arms folded loosely and a slight smile on his face, tools visible on the bench behind him",
+    "negatives": []
+  },
+  "A person is pouring a liquid or granular substance.": {
+    "positive": "a worker tipping a plastic jug slowly forward, a thin stream of clear liquid pouring into a funnel inserted in a barrel, the flow steady and uninterrupted",
+    "negatives": []
+  },
+  "A person is pressing a button on a control panel or device.": {
+    "positive": "a worker extending his index finger to press a green button on a machine console, the button lighting up as he withdraws his hand and watches the display screen change",
+    "negatives": []
+  },
+  "A person is pulling an object, such as a cart, pallet, or chain.": {
+    "positive": "a worker gripping a cart handle with both hands and walking backward at a slow, steady pace, the cart rolling smoothly behind him on its casters",
+    "negatives": [
+      "a worker placing both palms on a loaded cart and leaning forward pushing ahead"
+    ]
+  },
+  "A person is pushing an object, such as a cart, shelf, or materials.": {
+    "positive": "a worker placing both palms against a loaded cart and leaning forward slightly, pushing it ahead at a walking pace, the cart rolling in a straight line down the aisle",
+    "negatives": [
+      "a worker gripping a cart handle and walking backward pulling it"
+    ]
+  },
+  "A person is putting on Personal Protective Equipment, like a helmet or gloves.": {
+    "positive": "a worker lifting a white hard hat with both hands and settling it onto his head, then pulling a pair of work gloves over each hand, flexing his fingers to test the fit",
+    "negatives": [
+      "unbuckling a hard hat strap and lifting the helmet off, peeling off work gloves one finger at a time"
+    ]
+  },
+  "A person is rolling a cylindrical object like a barrel or tire.": {
+    "positive": "a worker tilting a large tire onto its edge and rolling it forward with both hands, the tire rotating steadily on its rim as it moves in a straight line across the floor",
+    "negatives": [
+      "a worker carrying a plastic bin at waist height walking across an aisle"
+    ]
+  },
+  "A person is rotating an object, such as a pipe, plank, or component.": {
+    "positive": "a worker holding a short metal pipe horizontally with both hands, turning it over slowly to inspect all sides, his gaze moving along the length of the pipe",
+    "negatives": [
+      "a worker lifting a plank from a stack and turning it lengthwise to inspect the grain"
+    ]
+  },
+  "A person is rotating wooden planks.": {
+    "positive": "a worker lifting a plank from a stack and turning it lengthwise, inspecting the grain before placing it onto a sawhorse, his movements deliberate and unhurried",
+    "negatives": [
+      "a worker holding a short metal pipe and turning it over to inspect all sides"
+    ]
+  },
+  "A person is rubbing their eyes.": {
+    "positive": "a worker pausing at his station, raising both hands to rub his closed eyes with his fingertips, his shoulders relaxing briefly before he lowers his hands and blinks a few times",
+    "negatives": []
+  },
+  "A person is rubbing their head.": {
+    "positive": "a worker running his palm slowly across the top of his head, fingers scratching lightly at his scalp, his expression relaxed and thoughtful as he looks at a diagram on the wall",
+    "negatives": []
+  },
+  "A person is running.": {
+    "positive": "a worker jogging along a clear warehouse corridor, arms pumping gently and strides even, his pace moderate as he heads toward an open bay door at the far end, no hazard behind him, not looking back in fear, not sprinting away from anything, the running is intentional but unhurried, no smoke, no collapsing objects, no sign of danger",
+    "negatives": [
+      "a worker sprinting away from a collapsing shelf looking back in panic with arms pumping desperately",
+      "a worker walking at an even pace down a clear aisle with arms swinging gently"
+    ]
+  },
+  "A person is sealing cardboard boxes, often with tape.": {
+    "positive": "a worker pulling a strip of clear packing tape across the top flaps of a cardboard box, smoothing it down with his palm, the tape dispenser clicking as he pulls another strip",
+    "negatives": []
+  },
+  "A person is showing signs of physical discomfort, pain, or fatigue.": {
+    "positive": "a worker leaning one hand against a wall, his other hand pressing into his lower back, his face slightly grimacing as he shifts his weight from one foot to the other",
+    "negatives": []
+  },
+  "A person is sitting down.": {
+    "positive": "a worker lowering himself into a chair at a break table, his back settling against the chair rest, both arms resting loosely on the armrests as his legs stretch out slightly, body weight fully supported by the chair in a relaxed break-time posture",
+    "negatives": [
+      "a worker pressing hands against his thighs rising from a crouch to a full stand",
+      "a worker lowering into a deep squat with heels flat on the ground"
+    ]
+  },
+  "A person is stacking objects on top of one another.": {
+    "positive": "a worker placing boxes one atop another, aligning the corners carefully with both hands, the stack growing taller but remaining straight and stable",
+    "negatives": []
+  },
+  "A person is standing still.": {
+    "positive": "a worker standing upright on a clean factory floor, both feet planted shoulder-width apart, arms hanging relaxed at his sides, his gaze directed forward without fidgeting, no emergency happening nearby, no fallen person on the ground, no one else clustering around a scene, the worker alone and calm in a normal work setting, not facing toward any accident or hazard",
+    "negatives": [
+      "a cluster of workers standing motionless facing a fallen coworker at an emergency scene",
+      "a worker standing near a chemical spill waving both arms in wide X patterns shouting at others to stop"
+    ]
+  },
+  "A person is taking a photo with a phone or camera.": {
+    "positive": "a worker holding a smartphone at eye level with both hands, framing a piece of equipment on the screen, his finger tapping the shutter button as the screen flashes briefly",
+    "negatives": []
+  },
+  "A person is taking off Personal Protective Equipment.": {
+    "positive": "a worker unbuckling his hard hat strap and lifting the helmet off, setting it on a shelf before peeling off his work gloves one finger at a time",
+    "negatives": [
+      "lifting a white hard hat and settling it onto his head, then pulling work gloves over each hand"
+    ]
+  },
+  "A person is tearing a piece of paper or material.": {
+    "positive": "a worker gripping a sheet of paper with both hands along a perforated line, pulling the halves apart with a short, clean tear, then setting one half down on the desk",
+    "negatives": []
+  },
+  "A person is testing the functionality of a finished product.": {
+    "positive": "a worker pressing buttons on a newly assembled device, watching indicator lights blink in sequence, nodding to himself as each function responds correctly",
+    "negatives": []
+  },
+  "A person is tying a bundle of fabric.": {
+    "positive": "a worker gathering the corners of a large cloth square and wrapping a cord around them, pulling the knot tight with a single firm tug, the bundle now secure and compact",
+    "negatives": []
+  },
+  "A person is unloading materials from a vehicle or piece of equipment.": {
+    "positive": "a worker lifting boxes from inside a truck and handing them down to a coworker on the ground, the two moving in a steady rhythm, each box placed gently onto a waiting pallet",
+    "negatives": [
+      "a worker lifting boxes from a pallet and stacking them neatly inside an open truck bed"
+    ]
+  },
+  "A person is using a flashlight to search an area.": {
+    "positive": "a worker crouching beside a dark machine base, sweeping a flashlight beam slowly back and forth, the circle of light moving across pipes and valves as he peers into the shadows",
+    "negatives": []
+  },
+  "A person is using a hammer on a mechanical component.": {
+    "positive": "a worker tapping a metal bracket with a small hammer, each strike light and controlled, the bracket shifting slightly into its correct position against the frame",
+    "negatives": []
+  },
+  "A person is using a jack to lift a vehicle.": {
+    "positive": "a worker pumping the handle of a floor jack beneath a car's chassis, the vehicle rising slowly and evenly, his other hand resting on the fender to check the lift height",
+    "negatives": []
+  },
+  "A person is using a machine to cut materials like metal sheets.": {
+    "positive": "a worker feeding a flat metal sheet into a bench shear, the blade descending with a smooth cutting sound, the trimmed piece falling neatly onto a collection tray below",
+    "negatives": []
+  },
+  "A person is using a scanner to read a barcode or label.": {
+    "positive": "a worker holding a handheld scanner over a shipping label, the red laser line crossing the barcode, a beep confirming the scan as he lowers the scanner and picks up the next package",
+    "negatives": []
+  },
+  "A person is using a sewing machine.": {
+    "positive": "a worker seated before a sewing machine, guiding a piece of dark fabric under the needle with both hands, the machine humming steadily as stitches form in a straight line",
+    "negatives": []
+  },
+  "A person is using a tape measure to measure something.": {
+    "positive": "a worker extending a yellow tape measure along a steel beam, his thumb locking the tape at the marked point, his eyes reading the measurement before he writes it down on a nearby notepad",
+    "negatives": []
+  },
+  "A person is using a tool to fasten parts together with screws.": {
+    "positive": "a worker holding two metal brackets aligned against each other, driving a screw through the holes with a power drill, the tool whirring briefly before he releases the trigger and checks the tightness",
+    "negatives": []
+  },
+  "A person is using a tool to stamp a mark onto an object.": {
+    "positive": "a worker pressing a metal stamp firmly against a leather tag, his palm bearing down on the handle, then lifting the stamp to reveal a clean indented mark",
+    "negatives": []
+  },
+  "A person is using a wrench to tighten or loosen a nut or bolt.": {
+    "positive": "a worker fitting an adjustable wrench around a hex nut, pulling the handle toward himself in a smooth arc, the nut turning evenly without slipping",
+    "negatives": []
+  },
+  "A person is using fire or a torch to heat a piece of metal.": {
+    "positive": "a worker holding a small blowtorch in one hand, the blue flame directed at a bent metal rod, the heated area slowly turning orange as he rotates the rod with pliers in his other hand",
+    "negatives": []
+  },
+  "A person is using hand signals to communicate with someone.": {
+    "positive": "a worker raising one arm with palm facing forward toward a forklift operator, then making a slow sideways sweeping motion, the forklift responding by turning in the indicated direction, not a casual conversation, not arguing, one person deliberately directing a vehicle with clear arm movements, no speaking involved",
+    "negatives": [
+      "two workers facing each other speaking with calm expressions near a workstation",
+      "two workers with furrowed brows and raised voices jabbing fingers at a damaged part"
+    ]
+  },
+  "A person is visually inspecting a piece of paper, equipment or a product.": {
+    "positive": "a worker holding a small machined part up to the light, rotating it between his thumb and forefinger, his eyes scanning the surface as he checks for visible defects, not looking at a screen or monitor, not watching a running machine, the object held close to his face for detailed examination",
+    "negatives": [
+      "a worker seated at a desk with eyes focused on a glowing monitor",
+      "a worker standing with arms folded tracking products moving on a conveyor"
+    ]
+  },
+  "A person is walking.": {
+    "positive": "a worker walking at an even pace down a clear warehouse aisle, his strides regular and balanced, arms swinging gently at his sides",
+    "negatives": [
+      "a worker sprinting away from a collapsing shelf looking back in panic",
+      "a worker jogging along a corridor at a moderate pace toward an open bay door"
+    ]
+  },
+  "A person is watching a work process or machine in operation.": {
+    "positive": "a worker standing a few feet from a running conveyor belt, arms folded loosely, his head making small slow nods as he tracks the regular movement of products passing by, not holding any object or tool, not inspecting a single part closely, observing from a distance while the machine runs, the machine operating normally without any smoke, fire, or spill, the worker's expression calm and routine",
+    "negatives": [
+      "a worker holding a small part up to the light rotating it between his fingers checking for defects",
+      "a worker seated at a desk with eyes fixed on a glowing monitor"
+    ]
+  },
+  "A person is wrapping a chain around an object.": {
+    "positive": "a worker circling a thick metal chain around a heavy steel pipe, each loop laid neatly beside the previous one, his gloved hands pulling the links snug against the surface",
+    "negatives": []
+  },
+  "A person is writing notes on a clipboard or paper.": {
+    "positive": "a worker standing beside a machine panel, pen moving steadily across a notepad on a clipboard, his eyes shifting between the gauges on the panel and the paper as he records readings",
+    "negatives": []
+  },
+  "A person is yawning.": {
+    "positive": "a worker opening his mouth wide while covering it with his fist, his eyes squeezing shut briefly, then lowering his hand and shaking his head once before returning his focus to his workstation",
+    "negatives": []
+  },
+  "A person or machine is loading materials onto a truck.": {
+    "positive": "a worker and a forklift working together at a loading dock, the forklift lifting a pallet of boxes while the worker guides the placement with hand signals, the pallet settling gently onto the truck bed",
+    "negatives": []
+  },
+  "A person or machine is unloading materials from a truck.": {
+    "positive": "a worker sliding boxes from the edge of a truck bed onto a waiting conveyor, the conveyor carrying each box steadily into the warehouse, the worker's movements matching the machine's pace",
+    "negatives": []
+  },
+  "A person or object is visible on a security camera feed.": {
+    "positive": "a grainy overhead monitor showing a worker walking through a warehouse aisle, the timestamp and camera number displayed in the corner of the screen",
+    "negatives": []
+  },
+  "A police officer is arresting or detaining a person.": {
+    "positive": "a uniformed officer holding a worker's wrist behind his back, the other hand guiding the worker toward a police car, both moving at a measured walking pace",
+    "negatives": []
+  },
+  "An action is being viewed on a vehicle's onboard camera screen.": {
+    "positive": "a dashboard display showing a rearview feed of a warehouse yard, the grid lines superimposed on the screen as a worker walks across the frame in the distance",
+    "negatives": []
+  },
+  "One or more people are connecting pipes or fittings together.": {
+    "positive": "two workers kneeling beside a trench, one holding two pipe ends aligned while the other tightens a coupling with a wrench, the joint coming together squarely",
+    "negatives": []
+  },
+  "One or more people are talking to each other.": {
+    "positive": "two workers facing each other near a workstation, speaking with calm expressions, one nodding occasionally, their hands resting on their hips or holding coffee mugs, not shouting, not making large arm gestures, not arguing, a relaxed face-to-face conversation with normal body language",
+    "negatives": [
+      "two workers with furrowed brows and raised voices jabbing fingers at a damaged part"
+    ]
+  },
+  "Two or more people are having a verbal argument.": {
+    "positive": "two workers standing close together near a workbench, brows furrowed and voices raised, one jabbing his finger toward a damaged part on the table while the other throws his hands up, not a calm discussion, faces tense and angry, aggressive finger-pointing and defensive arm-raising, not using hand signals to direct vehicles",
+    "negatives": [
+      "two workers facing each other speaking with calm expressions near a workstation"
+    ]
+  },
+  "Two people are shaking hands.": {
+    "positive": "two workers facing each other in a warehouse aisle, right hands clasped in a brief firm grip, both nodding once before releasing and stepping back",
+    "negatives": []
+  }
+}
