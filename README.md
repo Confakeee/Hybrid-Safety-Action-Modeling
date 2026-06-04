@@ -48,6 +48,10 @@ This step loads the extracted video features, trains a projection layer to map t
 
 ## Experiments
 
+## Reproducibility
+For reproducibility, we set the random seed to 42 in all experiments.  
+Due to hardware differences, CUDA nondeterminism, and library versions, reproduced results may show slight variations from the reported results.
+
 ### Comparison Experiments
 - **Backbone Comparison**:
 backbone: CLIP4clip  sampling: mean  pooling: mean
